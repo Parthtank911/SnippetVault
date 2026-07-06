@@ -92,3 +92,9 @@ To ensure enterprise-grade security for your snippet data, the application uses 
 - `npm run dev`: Starts the development server with HMR.
 - `npm run build`: Compiles the React/Vite application into production-ready static assets in `/dist`.
 - `npm run lint`: Validates the React and JavaScript syntax for errors or warnings.
+
+# SnippetVault
+
+🔗 **Live Demo:** [snippetvault-ck1w.onrender.com](https://snippetvault-ck1w.onrender.com)
+
+Store, organize, and access your code snippets.
